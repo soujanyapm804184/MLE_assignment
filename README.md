@@ -75,3 +75,4 @@ python3 app.py
 ![Cost analysis Screenshot](images/costanalysis_charts.png)
 
 ![Billing Info Screenshot](images/Billing%20Screenshot.png)
+PR update
